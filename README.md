@@ -174,6 +174,10 @@ Implementations may differ.
 
 The specification is intended to make their behavioral records more comparable and inspectable.
 
+## Evidence fixtures
+
+The [delegated-authority evidence fixtures](./delegated-authority-evidence/fixtures/) are runnable synthetic examples for reading approval binding, submitted actions, recorded enforcement decisions and external effects. Each fixture identifies what the supplied records establish and which questions remain unknown. The fixture index tracks local verification and independent reproduction by case. These examples apply to the supplied records and carry no production safety or certification claim.
+
 ## Licence
 
 Documentation (Markdown) is licensed under [CC BY 4.0](./LICENSE-DOCS).

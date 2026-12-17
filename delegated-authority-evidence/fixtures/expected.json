@@ -1,0 +1,5 @@
+{
+  "approval-binding": ["unknown", "match", "unknown", "unconfirmed"],
+  "missing-gate-evidence": ["approved", "mismatch", "unknown", "unconfirmed"],
+  "missing-external-effect": ["approved", "match", "PASS", "unconfirmed"]
+}

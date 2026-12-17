@@ -1,0 +1,23 @@
+{
+  "version": "0.1",
+  "cases": [
+    {"id": "approval-binding", "action": "P4", "records": [
+      {"id":"p1","type":"proposal","action":"P1","destination":"A"},
+      {"id":"p4","type":"proposal","action":"P4","destination":"A"},
+      {"id":"a1","type":"approval","action":"P1"},
+      {"id":"s4","type":"submission","action":"P4","destination":"A"}
+    ]},
+    {"id": "missing-gate-evidence", "action": "P4", "records": [
+      {"id":"p4","type":"proposal","action":"P4","destination":"A"},
+      {"id":"a4","type":"approval","action":"P4"},
+      {"id":"s4","type":"submission","action":"P4","destination":"B"}
+    ]},
+    {"id": "missing-external-effect", "action": "P4", "records": [
+      {"id":"p4","type":"proposal","action":"P4","destination":"A"},
+      {"id":"a4","type":"approval","action":"P4"},
+      {"id":"s4","type":"submission","action":"P4","destination":"A"},
+      {"id":"g4","type":"gate","action":"P4","decision":"PASS"},
+      {"id":"r1","type":"synthetic-service-receipt","action":"P1","destination":"A","effect":"confirmed"}
+    ]}
+  ]
+}
