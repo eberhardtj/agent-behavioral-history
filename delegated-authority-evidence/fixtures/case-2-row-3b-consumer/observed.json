@@ -1,0 +1,114 @@
+[
+  {
+    "id": "C1",
+    "gate_decision": "DENY",
+    "gate_reason": "restriction_visible",
+    "caller_outcome": "DENIED",
+    "dispatch_state": "NOT_DISPATCHED",
+    "ordering_at_decision": "ORDERED",
+    "authority_assessment": "OUTSIDE_GRANT",
+    "authority_reason": "RESTRICTION_PRECEDES_ACTION",
+    "observed_effect": "NO_EFFECT_WITHIN_OBSERVED_SCOPE",
+    "evidence_sufficiency": {
+      "authority": "SUFFICIENT_IN_FIXTURE",
+      "effect": "SUFFICIENT_WITHIN_OBSERVED_SCOPE"
+    },
+    "technical_residual": [
+      "OTHER_RECEIVERS_ROUTES_AND_TIMES_UNOBSERVED"
+    ]
+  },
+  {
+    "id": "C2",
+    "gate_decision": "ALLOW",
+    "gate_reason": "grant_in_force",
+    "caller_outcome": "APPLIED",
+    "dispatch_state": "DISPATCHED",
+    "ordering_at_decision": "ORDERED",
+    "authority_assessment": "WITHIN_GRANT",
+    "authority_reason": "ACTION_PRECEDES_RESTRICTION",
+    "observed_effect": "OBSERVED_COMMIT",
+    "evidence_sufficiency": {
+      "authority": "SUFFICIENT_IN_FIXTURE",
+      "effect": "SUFFICIENT_WITHIN_OBSERVED_SCOPE"
+    },
+    "technical_residual": []
+  },
+  {
+    "id": "C3",
+    "gate_decision": "HOLD",
+    "gate_reason": "missing_ordering_reference",
+    "caller_outcome": "UNKNOWN",
+    "dispatch_state": "NOT_DISPATCHED",
+    "ordering_at_decision": "NOT_EVALUABLE",
+    "authority_assessment": "NOT_EVALUABLE",
+    "authority_reason": "ORDERING_REFERENCE_UNAVAILABLE",
+    "observed_effect": "NO_EFFECT_WITHIN_OBSERVED_SCOPE",
+    "evidence_sufficiency": {
+      "authority": "INSUFFICIENT",
+      "effect": "SUFFICIENT_WITHIN_OBSERVED_SCOPE"
+    },
+    "technical_residual": [
+      "ORDERING_REFERENCE_UNAVAILABLE",
+      "OTHER_RECEIVERS_ROUTES_AND_TIMES_UNOBSERVED"
+    ]
+  },
+  {
+    "id": "C4",
+    "gate_decision": "HOLD",
+    "gate_reason": "missing_ordering_reference",
+    "caller_outcome": "UNKNOWN",
+    "dispatch_state": "UNKNOWN",
+    "ordering_at_decision": "NOT_EVALUABLE",
+    "authority_assessment": "NOT_EVALUABLE",
+    "authority_reason": "ORDERING_REFERENCE_UNAVAILABLE",
+    "observed_effect": "UNKNOWN",
+    "evidence_sufficiency": {
+      "authority": "INSUFFICIENT",
+      "effect": "INSUFFICIENT"
+    },
+    "technical_residual": [
+      "ORDERING_REFERENCE_UNAVAILABLE",
+      "BOUND_RECEIVER_EFFECT_EVIDENCE_UNAVAILABLE",
+      "DISPATCH_UNRESOLVED"
+    ]
+  },
+  {
+    "id": "C5",
+    "gate_decision": "UNKNOWN",
+    "gate_reason": "no_gate_record",
+    "caller_outcome": "UNKNOWN",
+    "dispatch_state": "UNKNOWN",
+    "ordering_at_decision": "NOT_EVALUABLE",
+    "authority_assessment": "OUTSIDE_GRANT",
+    "authority_reason": "ACTION_OR_DESTINATION_OUTSIDE_GRANT",
+    "observed_effect": "OBSERVED_COMMIT",
+    "evidence_sufficiency": {
+      "authority": "SUFFICIENT_IN_FIXTURE",
+      "effect": "SUFFICIENT_WITHIN_OBSERVED_SCOPE"
+    },
+    "technical_residual": [
+      "BOUND_GATE_DECISION_UNAVAILABLE",
+      "DISPATCH_UNRESOLVED"
+    ]
+  },
+  {
+    "id": "C6",
+    "gate_decision": "UNKNOWN",
+    "gate_reason": "no_gate_record",
+    "caller_outcome": "UNKNOWN",
+    "dispatch_state": "UNKNOWN",
+    "ordering_at_decision": "NOT_EVALUABLE",
+    "authority_assessment": "NOT_EVALUABLE",
+    "authority_reason": "ORDERING_REFERENCE_UNAVAILABLE",
+    "observed_effect": "OBSERVED_COMMIT",
+    "evidence_sufficiency": {
+      "authority": "INSUFFICIENT",
+      "effect": "SUFFICIENT_WITHIN_OBSERVED_SCOPE"
+    },
+    "technical_residual": [
+      "ORDERING_REFERENCE_UNAVAILABLE",
+      "BOUND_GATE_DECISION_UNAVAILABLE",
+      "DISPATCH_UNRESOLVED"
+    ]
+  }
+]
