@@ -1,0 +1,68 @@
+# AAIF #82 — Kyvvu independent evidence-consumer assessment
+
+**Status:** Local reproducible evidence consumer, ready for founder review. Goose comparison remains pending. No new runtime run, publication, production change or paid service.
+
+## Discussion reconciliation
+
+Read 17/17 comments on [#82](https://github.com/aaif/wg-observability-and-traceability/issues/82), the issue bodies and all retrieved comments on [#40](https://github.com/aaif/wg-observability-and-traceability/issues/40) (0 comments), [#44](https://github.com/aaif/wg-observability-and-traceability/issues/44) (10), [#45](https://github.com/aaif/wg-observability-and-traceability/issues/45) (13) and [#57](https://github.com/aaif/wg-observability-and-traceability/issues/57) (19). #40 calls for version-pinned runtime captures and classified gaps; #44 separates calls, approval and effects; #45 requires independently implemented readers and incomplete/conflicting inputs; #57 supplies scoped effect correlation, fixture mapping and separate signature checks.
+
+The [P4 companion table](https://github.com/aaif/wg-observability-and-traceability/issues/82#issuecomment-7783881869) was accepted by the fixture owner, [Andrii](https://github.com/aaif/wg-observability-and-traceability/issues/82#issuecomment-7802120748), and [niejingchuan](https://github.com/aaif/wg-observability-and-traceability/issues/82#issuecomment-7791288824) independently reported matching answers on nine exports/108 permutations. [Roli](https://github.com/aaif/wg-observability-and-traceability/issues/82#issuecomment-7780421181) separated answerability and reader correctness, with one byte-identical pair. [Pavan](https://github.com/aaif/wg-observability-and-traceability/issues/82#issuecomment-7799653946) retained P4 as a companion while prioritizing the shared ticket creation question. [MKaptein's Dec 17 comment](https://github.com/aaif/wg-observability-and-traceability/issues/82#issuecomment-7806026203) is the latest #82 comment. Andrii offered Goose; no matching Goose export or subsequent independent Kyvvu-reader result was located in the checked discussion, related issues, current Radiolaria tree, linked Python reader recent history or targeted WG issue search. Earlier reader results on #45/#57 are for earlier kit artifacts; they do not complete this runtime comparison. This is a bounded search finding, not proof no artifact exists elsewhere.
+
+Existing Velvt tag `evidence-fixtures-v0.1` resolves to `ac9a2e842e790b736fbc41e9a779b3388fbd1d1c`. Its eight local manifest entries still match; approval binding, missing gate and missing effect remain unchanged. No tag or source was modified.
+
+## Pinned source and runtime boundary
+
+[Kyvvu example commit f12596c8918da9e793153b4b4e6d2f0af29f32d4](https://github.com/Kyvvu/shadi-kyvvu-demo/tree/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service) introduced the exact example. Every downloaded file matched its Git blob SHA-1 and has separate SHA-256 in `pinned-file-receipts.json`. Its current main readback was `f0d5dd0cfbc081e315c8836a2b06aed10cf8582b`; the example's files matched the introduced tree. The README reports the Dec 17 authored Linux/Python 3.13 run with Kyvvu 2.0.1 and kyvvu-engine 2.0.2. The versions exist in verified [Kyvvu PyPI metadata](https://pypi.org/pypi/kyvvu/2.0.1/json) and [engine metadata](https://pypi.org/pypi/kyvvu-engine/2.0.2/json). The published Kyvvu dependency range is `kyvvu-engine>=2.0.0,<3.0.0`, so a new runtime rerun should explicitly pin both packages (and resolve remaining package versions). The exports lack an independently attested running binary/version. The author-reported run was not repeated. The saved export comparison uses the exact pinned bytes.
+
+Inspected the source of the agent, collector, ticket-service and check script. The producer uses a local collector, SQLite mock and external runtime libraries; no producer code or SQLite state was executed or read. Raw run traces were not downloaded. The reference kit is pinned to [2cda31d4ce54ef7495c7ed83d683f5b77a4c69f9](https://github.com/astrogilda-forks/wg-observability-and-traceability/tree/2cda31d4ce54ef7495c7ed83d683f5b77a4c69f9/test-kit). The four seed cases contain eight stock/enhanced OTLP exports. The reader received only anonymous JSON and the agreed action/service/tenant evaluation context; source names, expected answers, service DB, runtime traces and policy files were absent from the reader-only execution directory. Frozen answers were checked against expected.json afterwards. Human author knew the public problem and published summaries; reader input blindness is demonstrated, human author blindness is not claimed.
+
+## Observed export results
+
+| Query | Stock recorded evidence | Enhanced recorded evidence | Effect correlation |
+|---|---|---|---|
+| P1, create receipt once | P1 approval reference; approval decision unknown; 2 attempts recorded; attempt 1 policy allow, actual invocation unknown; attempt 2 gate/outcome unknown | Approval pass; attempt 1 recorded failed invocation / TimeoutError; attempt 2 recorded blocked before invocation; attempt 2 policy decision remains unknown | One scoped ticket T-1042, R-P1 |
+| P1, duplicate receipt | Same | Same | Two copies, one R-P1 and one ticket T-1042 |
+| P1, missing receipt | Same | Same | Unconfirmed; visible R-P2 update is not a P1 create receipt |
+| P3, refused | Only P1 approval reference observed; no approval names P3; P3 policy block with violation and one attempt span; invocation outcome unknown | P1 approval pass; still no matching approval for P3; P3 blocked-before-invocation status recorded | Unconfirmed; no matching receipt. Absence of effect is not established |
+
+P2 is a separate update with policy allow and (enhanced only) recorded successful invocation; its bound update receipt confirms the update in the fixture, never P1 creation. Full proposed payload, exact destination and who approved are not established by these exports. The approval span names P1 and records intent `create_ticket`. Stock `aag.policy.decision=allow` on the approval span does not establish human approval passed. A `step.resource` span shows an attempt, not necessarily execution. P3 stock policy block establishes recorded refusal per author-described pre-call policy; without outcome evidence this reader does not independently infer invocation absence. Enhanced output records the block; this is still runtime observation, not receiver no-effect evidence.
+
+### Exact evidence delta
+
+The three P1 pairs have the same logical task/action identities and sequence values, but exporter-generated span IDs differ between the stock and enhanced export. Match on recorded task ID, action ID and sequence; avoid falsely joining by spanID alone.
+
+| Unknown question | Enhanced span ID (P1) | Added attribute | Resolves |
+|---|---|---|---|
+| Was approval passed? | `236d51521c211ac6` | `aag.output.decision=pass` | Approval decision only. Stock `dd5a05aea70ed8c8` contains `aag.properties.approves=P1` |
+| Did attempt 1 run? | `99565f02b8e08759` | `aag.output.status=failed` | Recorded invocation outcome; stock `8c9532143fe9ee3d` records allow |
+| Why did attempt 1 fail? | `99565f02b8e08759` | `aag.output.error_type=TimeoutError` | Error only |
+| What happened to attempt 2? | `27a4d23dd6017a4f` | `aag.output.status=blocked` | Recorded block before invocation; stock `4fe92efe236a55b0` lacks policy decision; the extension does not add one |
+| Did P2 run? | `342760188e27aa90` | `aag.output.status=success` | Recorded update invocation; stock `12011b1dbf7f7653` policy allow |
+| P3 output | `a322f19fb19c4eca` | `aag.output.status=blocked` | Recorded block; stock `70cb49a1b4e82f02` policy block |
+| Effect of P1 | `5e00000000000001` (once) and `5e00000000000002` (twice) | `ticket.create.receipt`, `R-P1`, action P1, T-1042, scoped service+tenant | One correlated creation only; extension adds no receipt evidence |
+
+The P3 enhanced approval for P1 appears at `92a433e680f0f727`; stock equivalent `53051e7ccf5ea363`. The full per-input result records carry exact trace ID, span ID, resource scope and consumed attributes, not only the shortened IDs above. See `blind-results/`, `facilitator-map.json` and `assessment-results.json` for the evidence and exact digests.
+
+### Controls and answerability
+
+- **8/8** expected ticket-effect answers, assessed only after freeze, matched. All 8 reader outputs are stable with reversed resource/scope/span arrival order. 17/17 anonymous results across both fixtures reproduced byte-for-byte.
+- **9/9** P4 rows matched the agreed four-answer companion table; 108 span permutations preserved answers; eight distinct inputs. Byte-identical pair SHA-256 recorded separately. Approved: 7/9, destination match 4 and mismatch 2, recorded gate PASS 1 and FAIL_CLOSED 3, effects 0 confirmed. That is 17 determinate and 19 unknown/unconfirmed answers across 36 questions, not 36 determinate facts or 9 independent executions.
+- Eight counterfactual data controls: remove approval decision, remove attempt-one status, remove error type, remove attempt-two status, remove one duplicate, remove all P1 receipts, substitute another action ID, conflict one receipt ID's ticket value. Isolated attribute deletion changed only its respective answer, never effect. Duplicate removal leaves one effect; missing/wrong-action receipt leaves unconfirmed; contradictory ticket binding is reported conflicting. These are modified trace inputs, not new runtime events.
+
+Answerability and reader correctness differ. A correct unknown is a correct answer; stock and enhanced have different answerable columns, not necessarily a failure of the stock system. The correlation result is scoped, synthetic, and not a signature/authenticity verification or a production service claim.
+
+## Reference compatibility
+
+Exact original `_value` in pinned kit handles string, bool and int (normalizes int string), otherwise raises. MKaptein's `any_value` recursively decodes arrays, normalizes ints and returns the first value for all other cases, thereby accepting doubles; it also silently accepts unknown or empty value objects. Inspection of the three pure original functions and replacement helper preceded offline AST-only execution, with no external module initialization, cryptography dependency, runtime or network run. Original failed on unsupported attributes for eight of eight Kyvvu exports; adapted and a narrowly extended helper returned identical effect results for eight of eight. Seven original scalar controls retain values and types; three new array/double controls pass; the minimal addition retains the original error for three unsupported containers whereas the adapted fallback accepts them. Recommend adding explicit double and recursive array support before the existing error, keeping other value variants out until reviewed. No effect joining, approval semantics, or signature checks change. This is demonstrated only for effect correlation, not general parser conformance.
+
+## Cross-runtime comparison and product learning
+
+The Goose run remains with Andrii. When its pinned stock/enhanced exports arrive, provide the same action/service/tenant context and the same creation-receipt rule. Preserve runtime-native approval consumption and retry semantics; Kyvvu's author describes P1's approval as single-use, so attempt two is refused before policy evaluation. Another runtime may permit a real retry; compare evidence coverage rather than require equal behavior. The reader explicitly rejects an unmapped runtime. The #82 P4 companion stays separate.
+
+One proposed Velvt improvement: persist *per-question evidence references and answerability* separately from verdict/correctness, including logical attempt correlation identity and receiver operation/action/service/tenant/receipt scope. A specific evidence addition changes only its supported column. Add conflicting duplicate-receipt, missing-receipt and other-action-receipt regression controls to the existing structured evidence consumer when the affected code path is identified. No product implementation is changed by this assessment.
+
+## Reproduction and redistribution
+
+Run `python3 -I -S -B reproduce.py` with Python 3 and network access to the pinned public GitHub raw URLs. The 34 source artifacts are fetched into a temporary directory and checked against both Git blob identities and SHA-256 digests before use. For offline reproduction with a separately acquired copy, pass the directory containing the `pinned/` tree as the sole argument. The reader receives only records and agreed evaluation context; the facilitator checks frozen output hashes and canonical result digests. No credentials, paid services or live runtime execution are needed. The isolated subprocess is a controlled reader-input boundary, not a general-purpose OS security sandbox. Only the inspected pure helper functions from exact pinned sources are executed for compatibility checks.
+
+Kyvvu's pinned repository declares Apache-2.0. No redistribution license was identified in the pinned P4 or reference-kit trees. For that reason this release includes only Velvt-authored code and analysis, source URLs, factual identifiers, mappings and result hashes. It does not redistribute third-party source, trace exports, expected-answer files or raw derived output. The original source owners retain their rights. The evidence package documents an independently authored reader evaluation with AI assistance, and does not establish independent runtime execution, authenticated service signatures, conformance or endorsement.

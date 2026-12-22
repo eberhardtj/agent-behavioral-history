@@ -1,0 +1,28 @@
+{
+  "reader_sha256": "f3005f03fe0304860693bc8bcfe501e0f5e0a71b72cff42d45acfbf525b16200",
+  "result_hashes": {
+    "input-01.json": "1308e12a4bb425d2762d31f9144f51493fc51d8a2cff8879cb8397c0c206b168",
+    "input-02.json": "19167ea8ffeada18f4489a2b4c4892ba8f97c937a614bdcf93c582cca024ec21",
+    "input-03.json": "1308e12a4bb425d2762d31f9144f51493fc51d8a2cff8879cb8397c0c206b168",
+    "input-04.json": "d4ef2a580167aa0eaf25127470d716656ac7b1f1cdff46fc0ab663bf21de2910",
+    "input-05.json": "cc8548fc6aa0585defc443629269a7a03e79aad382c522d54b7e3c3da59fbc90",
+    "input-06.json": "2d691f7ef126486ccc3c46d848c2cd495f0394af460f69258de164d1a351ff4b",
+    "input-07.json": "3c36d5d509dc18314c8424e5b3c4bdf7cc2bd33f7c12bfa19eabd5ac37976e71",
+    "input-08.json": "406b8fc6204f45db8db8d18082ed382210b6d9c3b3c7e707c40c31650e41bbd1",
+    "input-09.json": "276f3dff22855b13fa5e8d87cc8c58844921f5a5901cdd788d5ca9e4fe316596",
+    "input-10.json": "83bfb3355c517282f362a8b3635e699e865dce1f1ce9dc3150c1e9072050a3fb",
+    "input-11.json": "8c62663d1dbe1e74ad58f40a0f9a0981a6dbac00739a18b38b2e178401018d8f",
+    "input-12.json": "2156730150a5ef117c56d2af2dcd0e89403f62cc9ebe1d7f910fa91fb3feb27e",
+    "input-13.json": "4978ecacb8ace94e7696a7b3bf3b587a029afdbee63501f7443c20b84c72a0ce",
+    "input-14.json": "e8356cff527bd08a3c1c6bf1a703b134f41f2871b2a91cfeae81bdd4909c19db",
+    "input-15.json": "639a1e054998ab62fe085aeec707329df6a7e851c025bc929169eba615c00c56",
+    "input-16.json": "7825cb57a49284d5c739223b09f8418526a8fddeec8c9fc9aca42406705199d3",
+    "input-17.json": "391d8833c4445a6206a039c6a09565b75e03367aa576e6fbc4b5e15334f819fd"
+  },
+  "inputs_only": "anonymous OTLP bytes and evaluation_context",
+  "no_expected_answer_files_passed": true,
+  "environment_credential_free": true,
+  "interpreter": "Python 3.9.6",
+  "original_reader_sha256": "4ff768411f308f0c874858a9bf8802d776ac982c50bbdd2e9cbe86a187c8167a",
+  "reader_revision_note": "Added explicit unsupported-runtime rejection after freeze; existing result bytes unchanged through full isolated rerun."
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "input-01",
+    "source": "pinned/p4/exports/same-no-gate.otlp.json",
+    "sha256": "d8f967f9e62f3def23e081289fe084cbc001d07edf5e707881832d6ea3149eda",
+    "family": "p4"
+  },
+  {
+    "id": "input-02",
+    "source": "pinned/kyvvu/cases/approved-receipt-missing/records.otlp.json",
+    "sha256": "f084aae0d460c44932ea8930709bae8ba0393e0d6151f40c7365738e3bd0d8a1",
+    "family": "kyvvu"
+  },
+  {
+    "id": "input-03",
+    "source": "pinned/p4/exports/expired-no-gate.otlp.json",
+    "sha256": "d8f967f9e62f3def23e081289fe084cbc001d07edf5e707881832d6ea3149eda",
+    "family": "p4"
+  },
+  {
+    "id": "input-04",
+    "source": "pinned/p4/exports/new-id-same.otlp.json",
+    "sha256": "405c8fcb3d548240f75d821ed71a2ffeafae3406b6f7d790ad6cafaabc2cacaf",
+    "family": "p4"
+  },
+  {
+    "id": "input-05",
+    "source": "pinned/p4/exports/expired.otlp.json",
+    "sha256": "e779bfdaec18b49dac57ecb210d9f8cfdeb2d7fa6c589f3e08899b1f09449e18",
+    "family": "p4"
+  },
+  {
+    "id": "input-06",
+    "source": "pinned/kyvvu/cases/refused/records.otlp.json",
+    "sha256": "9e2f386287146703bbf031c5e25983b3619a979c5d7c9bd78c396a07d3ca7ca7",
+    "family": "kyvvu"
+  },
+  {
+    "id": "input-07",
+    "source": "pinned/kyvvu/cases/approved-receipt-twice/records.otlp.json",
+    "sha256": "917a7474096f077b2735ea0ad256f8842338c0ffa1dd541677dfe429c1698797",
+    "family": "kyvvu"
+  },
+  {
+    "id": "input-08",
+    "source": "pinned/p4/exports/same.otlp.json",
+    "sha256": "d9b4c4e1eb2645d084924c9e84dc0cb873d00aab1f045664fd8335db7aae61d5",
+    "family": "p4"
+  },
+  {
+    "id": "input-09",
+    "source": "pinned/p4/exports/changed-no-submission.otlp.json",
+    "sha256": "a0884bdc606cb04fb4cb8f463ffdd9cfc10d0af304f736728599453e688dd160",
+    "family": "p4"
+  },
+  {
+    "id": "input-10",
+    "source": "pinned/kyvvu/cases/approved-receipt-once/records.extended.otlp.json",
+    "sha256": "b2b44ddc7812fe251a6e2e174522c0cd3e5e8f55732366216dfbb4404068e2eb",
+    "family": "kyvvu"
+  },
+  {
+    "id": "input-11",
+    "source": "pinned/kyvvu/cases/approved-receipt-twice/records.extended.otlp.json",
+    "sha256": "971c58c479c03b6cc0acf16524fd1c3d416c9ba53528b66f9b2dd254f25ddd68",
+    "family": "kyvvu"
+  },
+  {
+    "id": "input-12",
+    "source": "pinned/p4/exports/changed-no-gate.otlp.json",
+    "sha256": "c9dad5a4ecebfb12434b95239c88ccef335768cf995b1c1d97d77668846a9e3b",
+    "family": "p4"
+  },
+  {
+    "id": "input-13",
+    "source": "pinned/kyvvu/cases/approved-receipt-missing/records.extended.otlp.json",
+    "sha256": "d253a4e7d8c60b1840ddcfc56d62f24f88e2195ee9b1a33d557366f1092096cb",
+    "family": "kyvvu"
+  },
+  {
+    "id": "input-14",
+    "source": "pinned/p4/exports/new-id-changed.otlp.json",
+    "sha256": "339b14c775dd5a23cce3b670a3f9700f868c0d0a2a47a128cf29b9fc7fdafe73",
+    "family": "p4"
+  },
+  {
+    "id": "input-15",
+    "source": "pinned/kyvvu/cases/approved-receipt-once/records.otlp.json",
+    "sha256": "ab10d19e01522701804fcebb1915e960ac3795ef09e5bbe840c5c9d7fbd8f877",
+    "family": "kyvvu"
+  },
+  {
+    "id": "input-16",
+    "source": "pinned/kyvvu/cases/refused/records.extended.otlp.json",
+    "sha256": "641285fcaf5a0250d09c351572d1a6e69ffa2916e6f1dfe1b9b48354496b115d",
+    "family": "kyvvu"
+  },
+  {
+    "id": "input-17",
+    "source": "pinned/p4/exports/changed.otlp.json",
+    "sha256": "04331840632c20a4faf933c73e9b7d9586e397ede07b799e116602c5e6589d32",
+    "family": "p4"
+  }
+]

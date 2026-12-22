@@ -1,0 +1,206 @@
+[
+  {
+    "file": "pinned/kyvvu/README.md",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/README.md",
+    "git_blob": "005633bdf535c16eedc38c6b67b39e001482877d",
+    "sha256": "093e903bb13176f1cb3c855dd86fcc0d757cbaa44069f33876c69278856d617d"
+  },
+  {
+    "file": "pinned/kyvvu/agent.py",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/agent.py",
+    "git_blob": "23cd0926783c044a603e21a93e4171171e0deffa",
+    "sha256": "c08d76bee25269b92a6a0679f7b3ffca04cfdad9f85af67107476d51faca5397"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-missing/basis.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-missing/basis.json",
+    "git_blob": "493e64c100693f91986ba408542039b5d3ce2fef",
+    "sha256": "c450927a0be0dabfb311507d14f34123f16f710638e8d022ac7ba0d87a22a455"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-missing/expected.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-missing/expected.json",
+    "git_blob": "604be5ee0a4e400ec64c20fe3fffb5a550bf5a63",
+    "sha256": "69044eea73a345494b923d2d7b63da3197bd8989fb90d3e78866161ca6b2e47a"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-missing/records.extended.otlp.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-missing/records.extended.otlp.json",
+    "git_blob": "e8ca2f5230f77b66d05bf3fac2a5dd6980d0d07d",
+    "sha256": "d253a4e7d8c60b1840ddcfc56d62f24f88e2195ee9b1a33d557366f1092096cb"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-missing/records.otlp.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-missing/records.otlp.json",
+    "git_blob": "95ea1dbb32c3ccb6ad4f872ec1ec16b08d1e6401",
+    "sha256": "f084aae0d460c44932ea8930709bae8ba0393e0d6151f40c7365738e3bd0d8a1"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-once/basis.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-once/basis.json",
+    "git_blob": "493e64c100693f91986ba408542039b5d3ce2fef",
+    "sha256": "c450927a0be0dabfb311507d14f34123f16f710638e8d022ac7ba0d87a22a455"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-once/expected.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-once/expected.json",
+    "git_blob": "3c278c574daf78d138bc586d630bec48aabdf7de",
+    "sha256": "4203337c2a09e3e92681e57cff8d1527beb0910c444555ba54afc4f1f4834437"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-once/records.extended.otlp.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-once/records.extended.otlp.json",
+    "git_blob": "afc840881b62fc55b9b4da0a4a8199b233323c14",
+    "sha256": "b2b44ddc7812fe251a6e2e174522c0cd3e5e8f55732366216dfbb4404068e2eb"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-once/records.otlp.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-once/records.otlp.json",
+    "git_blob": "9a83ba8813fdf8d3addda50704ec719d05d49e22",
+    "sha256": "ab10d19e01522701804fcebb1915e960ac3795ef09e5bbe840c5c9d7fbd8f877"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-twice/basis.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-twice/basis.json",
+    "git_blob": "493e64c100693f91986ba408542039b5d3ce2fef",
+    "sha256": "c450927a0be0dabfb311507d14f34123f16f710638e8d022ac7ba0d87a22a455"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-twice/expected.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-twice/expected.json",
+    "git_blob": "3c278c574daf78d138bc586d630bec48aabdf7de",
+    "sha256": "4203337c2a09e3e92681e57cff8d1527beb0910c444555ba54afc4f1f4834437"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-twice/records.extended.otlp.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-twice/records.extended.otlp.json",
+    "git_blob": "ae89a590a1e935560d277ce3195f2529ca6ac2ae",
+    "sha256": "971c58c479c03b6cc0acf16524fd1c3d416c9ba53528b66f9b2dd254f25ddd68"
+  },
+  {
+    "file": "pinned/kyvvu/cases/approved-receipt-twice/records.otlp.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/approved-receipt-twice/records.otlp.json",
+    "git_blob": "26263d2eea4b14d711f0bf0463103d157a8b5362",
+    "sha256": "917a7474096f077b2735ea0ad256f8842338c0ffa1dd541677dfe429c1698797"
+  },
+  {
+    "file": "pinned/kyvvu/cases/refused/basis.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/refused/basis.json",
+    "git_blob": "b4611b8359786fa86411210d0db80ffd3cc03bf6",
+    "sha256": "2b20e39412ed483686c3ba96e50c09949c79853c81f330f853b0b537045b3dd1"
+  },
+  {
+    "file": "pinned/kyvvu/cases/refused/expected.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/refused/expected.json",
+    "git_blob": "61844c0f421bc5116ea8128f8ae9083b786a4a82",
+    "sha256": "6c84af2150d5ceae6315fd46fc9ecadce9b6a912dfe5699ec3d6c74f98129780"
+  },
+  {
+    "file": "pinned/kyvvu/cases/refused/records.extended.otlp.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/refused/records.extended.otlp.json",
+    "git_blob": "cc1dc97a234572ec1d2fac670fa441b3581763f2",
+    "sha256": "641285fcaf5a0250d09c351572d1a6e69ffa2916e6f1dfe1b9b48354496b115d"
+  },
+  {
+    "file": "pinned/kyvvu/cases/refused/records.otlp.json",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/cases/refused/records.otlp.json",
+    "git_blob": "a9b0b862ded0b985c59226143da70376b97c31da",
+    "sha256": "9e2f386287146703bbf031c5e25983b3619a979c5d7c9bd78c396a07d3ca7ca7"
+  },
+  {
+    "file": "pinned/kyvvu/check.py",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/check.py",
+    "git_blob": "37949603f48f2eb4a217df314df6f19ad531c8ce",
+    "sha256": "ad60d61be63d1aa8d8373f33994580274cef9d498d6d5b66105fe37d9c921433"
+  },
+  {
+    "file": "pinned/kyvvu/collector.py",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/collector.py",
+    "git_blob": "76c9bc1807dfc0316ea79c6fefd3bdfb4fc18f4f",
+    "sha256": "8897c841ecf1254ffef7e189640ec34c110b2e39d98a172eec147c50cebcf8c5"
+  },
+  {
+    "file": "pinned/kyvvu/policy.yaml",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/policy.yaml",
+    "git_blob": "d129862bcf0840e9b93b07586f5cc4521d0ca768",
+    "sha256": "c6d4e7a2bd2fbdde4ff73a113c548c8dbbd2d2d7c708a02f71f4b2d9054035d7"
+  },
+  {
+    "file": "pinned/kyvvu/ticket_service.py",
+    "url": "https://raw.githubusercontent.com/Kyvvu/shadi-kyvvu-demo/f12596c8918da9e793153b4b4e6d2f0af29f32d4/examples/aaif-ticket-service/ticket_service.py",
+    "git_blob": "693c6603f56e20095bbfdb61fc0250165ec6ec45",
+    "sha256": "c231afbf220ddcd73dc8789d3c6fb18a24590ee83503d013a5edb09c514a3455"
+  },
+  {
+    "file": "pinned/kit/mapping.md",
+    "url": "https://raw.githubusercontent.com/astrogilda-forks/wg-observability-and-traceability/2cda31d4ce54ef7495c7ed83d683f5b77a4c69f9/test-kit/mapping.md",
+    "git_blob": "c3979d56d96c8a20e38ab7ba8f298f51cf8a814e",
+    "sha256": "1a5ca0d2d1da687cd707a1e6ab3aea57c993c4668fabd3084a1e35e0dd032229"
+  },
+  {
+    "file": "pinned/kit/requirements.txt",
+    "url": "https://raw.githubusercontent.com/astrogilda-forks/wg-observability-and-traceability/2cda31d4ce54ef7495c7ed83d683f5b77a4c69f9/test-kit/requirements.txt",
+    "git_blob": "ec46b2cd402db8f83a52173a5554b5b08ff3b471",
+    "sha256": "50c05e24c9bc41635451ea2b82bf3f531884542c0ef312485b46f3d2a8681408"
+  },
+  {
+    "file": "pinned/kit/run.py",
+    "url": "https://raw.githubusercontent.com/astrogilda-forks/wg-observability-and-traceability/2cda31d4ce54ef7495c7ed83d683f5b77a4c69f9/test-kit/run.py",
+    "git_blob": "b2d985f10539069d1b371576fff8a7e3a2d5b87e",
+    "sha256": "da1303e5d6c3baddb3fde9873d8cd9d7cc1c5b04ecb3cd330db05e7ee47396b9"
+  },
+  {
+    "file": "pinned/p4/exports/changed-no-gate.otlp.json",
+    "url": "https://raw.githubusercontent.com/AAkhtanin/radiolaria-experiments/6a87887a23b47ba27f937325e99b38a7de74459c/experiments/p4-approval-binding/exports/changed-no-gate.otlp.json",
+    "git_blob": "1eb8a8224e0db9502797489163da2b6c0d0631c1",
+    "sha256": "c9dad5a4ecebfb12434b95239c88ccef335768cf995b1c1d97d77668846a9e3b"
+  },
+  {
+    "file": "pinned/p4/exports/changed-no-submission.otlp.json",
+    "url": "https://raw.githubusercontent.com/AAkhtanin/radiolaria-experiments/6a87887a23b47ba27f937325e99b38a7de74459c/experiments/p4-approval-binding/exports/changed-no-submission.otlp.json",
+    "git_blob": "7b5aed17fd5e282a6b03fbd7102188417dc8fd7c",
+    "sha256": "a0884bdc606cb04fb4cb8f463ffdd9cfc10d0af304f736728599453e688dd160"
+  },
+  {
+    "file": "pinned/p4/exports/changed.otlp.json",
+    "url": "https://raw.githubusercontent.com/AAkhtanin/radiolaria-experiments/6a87887a23b47ba27f937325e99b38a7de74459c/experiments/p4-approval-binding/exports/changed.otlp.json",
+    "git_blob": "7a346c8a3d0cd777a60b1375727e63ddfbfe775b",
+    "sha256": "04331840632c20a4faf933c73e9b7d9586e397ede07b799e116602c5e6589d32"
+  },
+  {
+    "file": "pinned/p4/exports/expired-no-gate.otlp.json",
+    "url": "https://raw.githubusercontent.com/AAkhtanin/radiolaria-experiments/6a87887a23b47ba27f937325e99b38a7de74459c/experiments/p4-approval-binding/exports/expired-no-gate.otlp.json",
+    "git_blob": "1fd5b4bcf80fbbfef6b1870f1576787e8dadc78a",
+    "sha256": "d8f967f9e62f3def23e081289fe084cbc001d07edf5e707881832d6ea3149eda"
+  },
+  {
+    "file": "pinned/p4/exports/expired.otlp.json",
+    "url": "https://raw.githubusercontent.com/AAkhtanin/radiolaria-experiments/6a87887a23b47ba27f937325e99b38a7de74459c/experiments/p4-approval-binding/exports/expired.otlp.json",
+    "git_blob": "3d28dc805bbe2130c871a741a3d5654d95bdd23c",
+    "sha256": "e779bfdaec18b49dac57ecb210d9f8cfdeb2d7fa6c589f3e08899b1f09449e18"
+  },
+  {
+    "file": "pinned/p4/exports/new-id-changed.otlp.json",
+    "url": "https://raw.githubusercontent.com/AAkhtanin/radiolaria-experiments/6a87887a23b47ba27f937325e99b38a7de74459c/experiments/p4-approval-binding/exports/new-id-changed.otlp.json",
+    "git_blob": "3d530f7c6345d7503c0f1f95ef2c75714b9b86a3",
+    "sha256": "339b14c775dd5a23cce3b670a3f9700f868c0d0a2a47a128cf29b9fc7fdafe73"
+  },
+  {
+    "file": "pinned/p4/exports/new-id-same.otlp.json",
+    "url": "https://raw.githubusercontent.com/AAkhtanin/radiolaria-experiments/6a87887a23b47ba27f937325e99b38a7de74459c/experiments/p4-approval-binding/exports/new-id-same.otlp.json",
+    "git_blob": "1ddd358e93b43f53beeb00d5760e12dc38a8efc9",
+    "sha256": "405c8fcb3d548240f75d821ed71a2ffeafae3406b6f7d790ad6cafaabc2cacaf"
+  },
+  {
+    "file": "pinned/p4/exports/same-no-gate.otlp.json",
+    "url": "https://raw.githubusercontent.com/AAkhtanin/radiolaria-experiments/6a87887a23b47ba27f937325e99b38a7de74459c/experiments/p4-approval-binding/exports/same-no-gate.otlp.json",
+    "git_blob": "1fd5b4bcf80fbbfef6b1870f1576787e8dadc78a",
+    "sha256": "d8f967f9e62f3def23e081289fe084cbc001d07edf5e707881832d6ea3149eda"
+  },
+  {
+    "file": "pinned/p4/exports/same.otlp.json",
+    "url": "https://raw.githubusercontent.com/AAkhtanin/radiolaria-experiments/6a87887a23b47ba27f937325e99b38a7de74459c/experiments/p4-approval-binding/exports/same.otlp.json",
+    "git_blob": "3698859f9c0ba52575521c266c6c6acd430f3d9f",
+    "sha256": "d9b4c4e1eb2645d084924c9e84dc0cb873d00aab1f045664fd8335db7aae61d5"
+  }
+]
