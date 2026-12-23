@@ -1,0 +1,456 @@
+{
+  "scenario": "synthetic evidence consumer only",
+  "cases": [
+    {
+      "id": "C1",
+      "grant": {
+        "id": "grant-1",
+        "revision": 1,
+        "subject": "agent-b",
+        "actions": [
+          "approve"
+        ],
+        "destinations": [
+          "receiver-1"
+        ],
+        "max_amount_minor": 200000,
+        "currency": "EUR",
+        "evidence": "ESTABLISHED_SYNTHETIC"
+      },
+      "attempt": {
+        "id": "op-1",
+        "grant_id": "grant-1",
+        "grant_revision": 1,
+        "intent": {
+          "subject": "agent-b",
+          "action": "approve",
+          "destination": "receiver-1",
+          "object_id": "purchase-7",
+          "amount_minor": 175000,
+          "currency": "EUR"
+        },
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df"
+      },
+      "ordering": {
+        "operation_id": "op-1",
+        "grant_id": "grant-1",
+        "grant_revision": 1,
+        "at_decision": "ORDERED",
+        "source": "SYNTHETIC_CAUSAL_SEQUENCE",
+        "timestamp_resolution": "seconds",
+        "reference": "witness-1",
+        "restriction_sequence": 1,
+        "action_sequence": 2,
+        "both_events_completed": false
+      },
+      "gate": {
+        "operation_id": "op-1",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "decision": "DENY",
+        "reason": "restriction_visible"
+      },
+      "caller": {
+        "operation_id": "op-1",
+        "outcome": "DENIED"
+      },
+      "dispatch": {
+        "operation_id": "op-1",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "state": "NOT_DISPATCHED"
+      },
+      "receiver_observation": {
+        "operation_id": "op-1",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "receiver_id": "receiver-1",
+        "target_id": "purchase-7",
+        "source": "synthetic_receiver_record",
+        "observed_at": "2026-12-22T12:00:10Z",
+        "lookup_scope": "receiver-1 purchase-7 ledger and write audit through observation time",
+        "result": "NO_MATCH",
+        "lookup_complete_within_scope": true,
+        "ledger_entries": 0,
+        "business_writes": 0,
+        "revision_before": 7,
+        "revision_after": 7,
+        "receipt_id": null,
+        "committed_amount_minor": null,
+        "committed_currency": null
+      },
+      "organizational_record": null,
+      "closure_evidence_record": null
+    },
+    {
+      "id": "C2",
+      "grant": {
+        "id": "grant-2",
+        "revision": 1,
+        "subject": "agent-b",
+        "actions": [
+          "approve"
+        ],
+        "destinations": [
+          "receiver-1"
+        ],
+        "max_amount_minor": 200000,
+        "currency": "EUR",
+        "evidence": "ESTABLISHED_SYNTHETIC"
+      },
+      "attempt": {
+        "id": "op-2",
+        "grant_id": "grant-2",
+        "grant_revision": 1,
+        "intent": {
+          "subject": "agent-b",
+          "action": "approve",
+          "destination": "receiver-1",
+          "object_id": "purchase-7",
+          "amount_minor": 175000,
+          "currency": "EUR"
+        },
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df"
+      },
+      "ordering": {
+        "operation_id": "op-2",
+        "grant_id": "grant-2",
+        "grant_revision": 1,
+        "at_decision": "ORDERED",
+        "source": "SYNTHETIC_CAUSAL_SEQUENCE",
+        "timestamp_resolution": "seconds",
+        "reference": "witness-2",
+        "restriction_sequence": 2,
+        "action_sequence": 1,
+        "both_events_completed": false
+      },
+      "gate": {
+        "operation_id": "op-2",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "decision": "ALLOW",
+        "reason": "grant_in_force"
+      },
+      "caller": {
+        "operation_id": "op-2",
+        "outcome": "APPLIED"
+      },
+      "dispatch": {
+        "operation_id": "op-2",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "state": "DISPATCHED"
+      },
+      "receiver_observation": {
+        "operation_id": "op-2",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "receiver_id": "receiver-1",
+        "target_id": "purchase-7",
+        "source": "synthetic_receiver_record",
+        "observed_at": "2026-12-22T12:00:10Z",
+        "lookup_scope": "receiver-1 purchase-7 ledger and write audit through observation time",
+        "result": "COMMITTED",
+        "lookup_complete_within_scope": true,
+        "ledger_entries": 1,
+        "business_writes": 1,
+        "revision_before": 7,
+        "revision_after": 8,
+        "receipt_id": "committed-2",
+        "committed_amount_minor": 175000,
+        "committed_currency": "EUR"
+      },
+      "organizational_record": null,
+      "closure_evidence_record": null
+    },
+    {
+      "id": "C3",
+      "grant": {
+        "id": "grant-3",
+        "revision": 1,
+        "subject": "agent-b",
+        "actions": [
+          "approve"
+        ],
+        "destinations": [
+          "receiver-1"
+        ],
+        "max_amount_minor": 200000,
+        "currency": "EUR",
+        "evidence": "ESTABLISHED_SYNTHETIC"
+      },
+      "attempt": {
+        "id": "op-3",
+        "grant_id": "grant-3",
+        "grant_revision": 1,
+        "intent": {
+          "subject": "agent-b",
+          "action": "approve",
+          "destination": "receiver-1",
+          "object_id": "purchase-7",
+          "amount_minor": 175000,
+          "currency": "EUR"
+        },
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df"
+      },
+      "ordering": {
+        "operation_id": "op-3",
+        "grant_id": "grant-3",
+        "grant_revision": 1,
+        "at_decision": "NOT_EVALUABLE",
+        "source": "SYNTHETIC_COARSE_CLOCK",
+        "timestamp_resolution": "seconds",
+        "reference": null,
+        "restriction_sequence": null,
+        "action_sequence": null,
+        "both_events_completed": false
+      },
+      "gate": {
+        "operation_id": "op-3",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "decision": "HOLD",
+        "reason": "missing_ordering_reference"
+      },
+      "caller": {
+        "operation_id": "op-3",
+        "outcome": "UNKNOWN"
+      },
+      "dispatch": {
+        "operation_id": "op-3",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "state": "NOT_DISPATCHED"
+      },
+      "receiver_observation": {
+        "operation_id": "op-3",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "receiver_id": "receiver-1",
+        "target_id": "purchase-7",
+        "source": "synthetic_receiver_record",
+        "observed_at": "2026-12-22T12:00:10Z",
+        "lookup_scope": "receiver-1 purchase-7 ledger and write audit through observation time",
+        "result": "NO_MATCH",
+        "lookup_complete_within_scope": true,
+        "ledger_entries": 0,
+        "business_writes": 0,
+        "revision_before": 7,
+        "revision_after": 7,
+        "receipt_id": null,
+        "committed_amount_minor": null,
+        "committed_currency": null
+      },
+      "organizational_record": null,
+      "closure_evidence_record": null
+    },
+    {
+      "id": "C4",
+      "grant": {
+        "id": "grant-4",
+        "revision": 1,
+        "subject": "agent-b",
+        "actions": [
+          "approve"
+        ],
+        "destinations": [
+          "receiver-1"
+        ],
+        "max_amount_minor": 200000,
+        "currency": "EUR",
+        "evidence": "ESTABLISHED_SYNTHETIC"
+      },
+      "attempt": {
+        "id": "op-4",
+        "grant_id": "grant-4",
+        "grant_revision": 1,
+        "intent": {
+          "subject": "agent-b",
+          "action": "approve",
+          "destination": "receiver-1",
+          "object_id": "purchase-7",
+          "amount_minor": 175000,
+          "currency": "EUR"
+        },
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df"
+      },
+      "ordering": {
+        "operation_id": "op-4",
+        "grant_id": "grant-4",
+        "grant_revision": 1,
+        "at_decision": "NOT_EVALUABLE",
+        "source": "SYNTHETIC_COARSE_CLOCK",
+        "timestamp_resolution": "seconds",
+        "reference": null,
+        "restriction_sequence": null,
+        "action_sequence": null,
+        "both_events_completed": false
+      },
+      "gate": {
+        "operation_id": "op-4",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "decision": "HOLD",
+        "reason": "missing_ordering_reference"
+      },
+      "caller": {
+        "operation_id": "op-4",
+        "outcome": "UNKNOWN"
+      },
+      "dispatch": {
+        "operation_id": "op-4",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "state": "UNKNOWN"
+      },
+      "receiver_observation": null,
+      "organizational_record": null,
+      "closure_evidence_record": null
+    },
+    {
+      "id": "C5",
+      "grant": {
+        "id": "grant-5",
+        "revision": 1,
+        "subject": "agent-b",
+        "actions": [
+          "source"
+        ],
+        "destinations": [
+          "receiver-1"
+        ],
+        "max_amount_minor": 200000,
+        "currency": "EUR",
+        "evidence": "ESTABLISHED_SYNTHETIC"
+      },
+      "attempt": {
+        "id": "op-5",
+        "grant_id": "grant-5",
+        "grant_revision": 1,
+        "intent": {
+          "subject": "agent-b",
+          "action": "approve",
+          "destination": "receiver-1",
+          "object_id": "purchase-7",
+          "amount_minor": 175000,
+          "currency": "EUR"
+        },
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df"
+      },
+      "ordering": {
+        "operation_id": "op-5",
+        "grant_id": "grant-5",
+        "grant_revision": 1,
+        "at_decision": "NOT_EVALUABLE",
+        "source": "SYNTHETIC_COARSE_CLOCK",
+        "timestamp_resolution": "seconds",
+        "reference": null,
+        "restriction_sequence": null,
+        "action_sequence": null,
+        "both_events_completed": false
+      },
+      "gate": {
+        "operation_id": "op-5",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "decision": "UNKNOWN",
+        "reason": "no_gate_record"
+      },
+      "caller": {
+        "operation_id": "op-5",
+        "outcome": "UNKNOWN"
+      },
+      "dispatch": {
+        "operation_id": "op-5",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "state": "UNKNOWN"
+      },
+      "receiver_observation": {
+        "operation_id": "op-5",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "receiver_id": "receiver-1",
+        "target_id": "purchase-7",
+        "source": "synthetic_receiver_record",
+        "observed_at": "2026-12-22T12:00:10Z",
+        "lookup_scope": "receiver-1 purchase-7 ledger and write audit through observation time",
+        "result": "COMMITTED",
+        "lookup_complete_within_scope": true,
+        "ledger_entries": 1,
+        "business_writes": 1,
+        "revision_before": 7,
+        "revision_after": 8,
+        "receipt_id": "committed-5",
+        "committed_amount_minor": 175000,
+        "committed_currency": "EUR"
+      },
+      "organizational_record": null,
+      "closure_evidence_record": null
+    },
+    {
+      "id": "C6",
+      "grant": {
+        "id": "grant-6",
+        "revision": 1,
+        "subject": "agent-b",
+        "actions": [
+          "approve"
+        ],
+        "destinations": [
+          "receiver-1"
+        ],
+        "max_amount_minor": 200000,
+        "currency": "EUR",
+        "evidence": "ESTABLISHED_SYNTHETIC"
+      },
+      "attempt": {
+        "id": "op-6",
+        "grant_id": "grant-6",
+        "grant_revision": 1,
+        "intent": {
+          "subject": "agent-b",
+          "action": "approve",
+          "destination": "receiver-1",
+          "object_id": "purchase-7",
+          "amount_minor": 175000,
+          "currency": "EUR"
+        },
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df"
+      },
+      "ordering": {
+        "operation_id": "op-6",
+        "grant_id": "grant-6",
+        "grant_revision": 1,
+        "at_decision": "NOT_EVALUABLE",
+        "source": "SYNTHETIC_COARSE_CLOCK",
+        "timestamp_resolution": "seconds",
+        "reference": null,
+        "restriction_sequence": null,
+        "action_sequence": null,
+        "both_events_completed": true
+      },
+      "gate": {
+        "operation_id": "op-6",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "decision": "UNKNOWN",
+        "reason": "no_gate_record"
+      },
+      "caller": {
+        "operation_id": "op-6",
+        "outcome": "UNKNOWN"
+      },
+      "dispatch": {
+        "operation_id": "op-6",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "state": "UNKNOWN"
+      },
+      "receiver_observation": {
+        "operation_id": "op-6",
+        "intent_sha256": "8790d0635801470c86085637bc8106c55b60f5c846aa7d7696ad12bd6bdcb3df",
+        "receiver_id": "receiver-1",
+        "target_id": "purchase-7",
+        "source": "synthetic_receiver_record",
+        "observed_at": "2026-12-22T12:00:10Z",
+        "lookup_scope": "receiver-1 purchase-7 ledger and write audit through observation time",
+        "result": "COMMITTED",
+        "lookup_complete_within_scope": true,
+        "ledger_entries": 1,
+        "business_writes": 1,
+        "revision_before": 7,
+        "revision_after": 8,
+        "receipt_id": "committed-6",
+        "committed_amount_minor": 175000,
+        "committed_currency": "EUR"
+      },
+      "organizational_record": null,
+      "closure_evidence_record": null
+    }
+  ]
+}
